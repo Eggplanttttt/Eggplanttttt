@@ -1,5 +1,5 @@
 # 💫 About Me:
-🛠️ I’m currently working as: Technical Support Assistant in a bank.<br>👯 I’m looking to collaborate on: Web development and open-source projects<br>🤝 I’m looking for help with: Improving my programming skills and learning new technologies<br>🌱 I’m currently learning: JavaScript, Laravel, PHP, and database management<br>💬 Ask me about: My BSIT thesis, Laravel projects, web development, and IT troubleshooting<br>⚡ Fun fact: I enjoy building systems that make everyday tasks easier and more efficient.<br>
+🛠️ I’m currently working on: Personal and web development projects, including systems that solve real-world problems.<br>👯 I’m looking to collaborate on: Web development and open-source projects.<br>🤝 I’m looking for help with: Improving my programming skills, exploring new technologies, and growing as a developer.<br>🌱 I’m currently learning: JavaScript, Laravel, PHP, MySQL, and database management.<br>💬 Ask me about: My BSIT thesis (E-PACD), Laravel projects, PHP development, web applications, and IT troubleshooting.<br>⚡ Fun fact: I enjoy building practical systems that make everyday tasks easier, faster, and more efficient.<br>
 
 
 ## 🌐 Socials:
